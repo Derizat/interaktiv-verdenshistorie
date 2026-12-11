@@ -1,0 +1,553 @@
+[
+{
+"id": "brumaire",
+"m": "1799-11",
+"date": "9. november 1799",
+"title": "Napoleon tager magten",
+"text": "General Napoleon Bonaparte, 30 år gammel, vælter den franske regering ved et statskup. Han bliver førstekonsul og er i praksis enehersker. Revolutionen er forbi, siger han, men krigen mod Østrig og Storbritannien fortsætter.",
+"lat": 48.86,
+"lon": 2.35,
+"cat": "politik"
+},
+{
+"id": "marengo",
+"m": "1800-06",
+"date": "14. juni 1800",
+"title": "Slaget ved Marengo",
+"text": "Napoleon har ført en hær over Alperne gennem Store Sankt Bernhard-passet og møder østrigerne i Norditalien. Slaget er næsten tabt, da general Desaix når frem med forstærkninger sidst på eftermiddagen. Desaix falder, men sejren giver Frankrig Norditalien tilbage.",
+"lat": 44.89,
+"lon": 8.68,
+"cat": "front"
+},
+{
+"id": "hohenlinden",
+"m": "1800-12",
+"date": "3. december 1800",
+"title": "Hohenlinden: Østrig giver op",
+"text": "General Moreau slår østrigerne i skovene øst for München, og vejen til Wien ligger åben. Østrig beder om våbenhvile og anerkender ved freden i Lunéville 9. februar 1801, at Frankrigs grænse går ved Rhinen.",
+"lat": 48.16,
+"lon": 11.99,
+"cat": "front"
+},
+{
+"id": "reden",
+"m": "1801-04",
+"date": "2. april 1801",
+"title": "Slaget på Reden",
+"text": "En britisk flåde angriber København for at tvinge Danmark ud af et neutralitetsforbund med Rusland, Sverige og Preussen. Viceadmiral Nelson leder angrebet på den danske forsvarslinje, som holder stand i over fire timer. Omkring 370 danskere og nordmænd falder, og Danmark må indgå våbenhvile.",
+"lat": 55.7,
+"lon": 12.63,
+"cat": "hav",
+"dk": true
+},
+{
+"id": "amiens",
+"m": "1802-03",
+"date": "25. marts 1802",
+"title": "Freden i Amiens",
+"text": "Storbritannien og Frankrig slutter fred. For første gang i ti år er der ikke krig i Europa. Men ingen af parterne stoler på den anden: Briterne rømmer ikke Malta, som de har lovet, og Napoleon udvider sin magt i Italien og Schweiz. Freden holder kun 14 måneder.",
+"lat": 49.89,
+"lon": 2.3,
+"cat": "politik"
+},
+{
+"id": "krig1803",
+"m": "1803-05",
+"date": "18. maj 1803",
+"title": "Krigen bryder ud igen",
+"text": "Storbritannien erklærer Frankrig krig. Napoleon besætter Hannover, som den britiske konge også er fyrste over, og samler en invasionshær ved Boulogne ved Den Engelske Kanal. For at skaffe penge har han tre uger før solgt det franske Louisiana i Nordamerika til USA.",
+"lat": 50.73,
+"lon": 1.61,
+"cat": "politik"
+},
+{
+"id": "code-civil",
+"m": "1804-03",
+"date": "21. marts 1804",
+"title": "Code civil: samme lov for alle",
+"text": "Napoleon indfører en ny lovbog, Code civil. Alle mænd er lige for loven, adelens særrettigheder er væk, og ejendomsretten er sikret. Til gengæld bestemmer manden over sin hustru og sine børn. Loven følger med de franske hære ud i Europa og præger mange landes love den dag i dag.",
+"lat": 48.86,
+"lon": 2.35,
+"cat": "samfund"
+},
+{
+"id": "kejser",
+"m": "1804-12",
+"date": "2. december 1804",
+"title": "Napoleon kroner sig selv til kejser",
+"text": "I Notre-Dame i Paris sætter Napoleon selv kejserkronen på sit hoved, mens pave Pius 7. ser på. Bagefter kroner han sin hustru Joséphine. Frankrig, der henrettede sin konge i 1793, er igen et monarki.",
+"lat": 48.853,
+"lon": 2.35,
+"cat": "politik"
+},
+{
+"id": "ulm",
+"m": "1805-10",
+"date": "20. oktober 1805",
+"title": "Østrigerne overgiver sig ved Ulm",
+"text": "Østrig og Rusland er gået i krig mod Napoleon. På få uger fører han sin hær, la Grande Armée, fra Kanalkysten til Donau og omringer en østrigsk hær ved Ulm. General Mack overgiver sig med omkring 25.000 mand næsten uden kamp.",
+"lat": 48.4,
+"lon": 9.99,
+"cat": "front"
+},
+{
+"id": "trafalgar",
+"m": "1805-10",
+"date": "21. oktober 1805",
+"title": "Slaget ved Trafalgar",
+"text": "Ud for Spaniens sydkyst knuser den britiske flåde under admiral Nelson en fransk-spansk flåde. Briterne erobrer eller ødelægger 18 af de 33 linjeskibe uden selv at miste et eneste, men Nelson bliver dræbt af en skarpskytte. Napoleon kan ikke længere true England med invasion.",
+"lat": 36.25,
+"lon": -6.2,
+"cat": "hav"
+},
+{
+"id": "austerlitz",
+"m": "1805-12",
+"date": "2. december 1805",
+"title": "Trekejserslaget ved Austerlitz",
+"text": "På årsdagen for sin kroning slår Napoleon en større russisk-østrigsk hær i Mähren. Han lokker fjenden til at angribe sin højre fløj og bryder så igennem i midten. Slaget regnes for hans største sejr. Østrig må slutte fred i Pressburg og afstå Venedig og Tyrol.",
+"lat": 49.13,
+"lon": 16.76,
+"cat": "front"
+},
+{
+"id": "broedre",
+"m": "1806-06",
+"date": "5. juni 1806",
+"title": "Napoleon gør sine brødre til konger",
+"text": "Napoleon fordeler Europas troner i familien. Broderen Louis bliver konge af Holland og Joseph af Napoli og senere Spanien. Jérôme får Westfalen, og svogeren Murat bliver storhertug af Berg. De nye fyrster skal først og fremmest skaffe soldater og penge til Frankrig.",
+"lat": 52.08,
+"lon": 4.31,
+"cat": "politik"
+},
+{
+"id": "rhinforbund",
+"m": "1806-07",
+"date": "12. juli 1806",
+"title": "Rhinforbundet: det tyske rige opløses",
+"text": "16 tyske fyrster, blandt dem kongerne af Bayern og Württemberg, melder sig ud af Det Tysk-romerske Rige og danner Rhinforbundet med Napoleon som beskytter. Den 6. august nedlægger kejser Frans kronen, og det gamle tyske rige fra middelalderen er væk.",
+"lat": 50.11,
+"lon": 8.68,
+"cat": "politik"
+},
+{
+"id": "jena",
+"m": "1806-10",
+"date": "14. oktober 1806",
+"title": "Jena og Auerstedt: Preussen knuses",
+"text": "Preussen har erklæret krig, men på én dag bliver den berømte preussiske hær slået i to slag: af Napoleon ved Jena og af marskal Davout ved Auerstedt. Knap to uger senere rider Napoleon ind i Berlin. Nederlaget sætter store reformer i gang i Preussen.",
+"lat": 50.93,
+"lon": 11.58,
+"cat": "front"
+},
+{
+"id": "fastland",
+"m": "1806-11",
+"date": "21. november 1806",
+"title": "Fastlandsspærringen",
+"text": "Fra Berlin forbyder Napoleon al handel med Storbritannien i de lande, han behersker. Når han ikke kan slå briterne til søs, vil han ruinere dem. Men smugleriet blomstrer, og kravet om at overholde spærringen trækker ham ind i nye krige i Portugal og Rusland.",
+"lat": 52.52,
+"lon": 13.4,
+"cat": "samfund"
+},
+{
+"id": "eylau",
+"m": "1807-02",
+"date": "7.–8. februar 1807",
+"title": "Blodbadet ved Eylau",
+"text": "I snestorm kæmper Napoleon mod russerne i Østpreussen. Efter to dage har ingen vundet, og anslået 40.000 mand er dræbt eller såret. Det er første gang, Napoleon ikke vinder et stort slag. Først ved Friedland 14. juni slår han russerne afgørende.",
+"lat": 54.39,
+"lon": 20.64,
+"cat": "front"
+},
+{
+"id": "tilsit",
+"m": "1807-07",
+"date": "7.–9. juli 1807",
+"title": "Freden i Tilsit",
+"text": "Napoleon og zar Alexander 1. har mødtes på en tømmerflåde midt i floden Njemen. De slutter fred og forbund og deler Europa mellem sig. Preussen mister halvdelen af sit land: Vest for Elben opstår Kongeriget Westfalen, og af de polske områder dannes Hertugdømmet Warszawa.",
+"lat": 55.08,
+"lon": 21.88,
+"cat": "politik"
+},
+{
+"id": "bombardement",
+"m": "1807-09",
+"date": "2.–5. september 1807",
+"title": "Københavns bombardement",
+"text": "Briterne frygter, at Napoleon vil tage den danske flåde, og kræver den udleveret. Da Danmark nægter, bombarderer en britisk hær København i tre nætter. Store dele af byen brænder, og anslået flere hundrede civile bliver dræbt. Briterne sejler bort med flåden, og Danmark slutter sig til Napoleon.",
+"lat": 55.68,
+"lon": 12.57,
+"cat": "front",
+"dk": true
+},
+{
+"id": "kanonbaade",
+"m": "1807-10",
+"until": "1814-01",
+"ongoing": "Kanonbådskrigen",
+"date": "1807–1814",
+"title": "Kanonbådskrigen",
+"text": "Uden flåde fører Danmark-Norge krig mod Storbritannien med små, roede kanonbåde og med kaperskibe, der tager britiske handelsskibe. Briterne svarer med blokade. I Norge, som er afhængigt af korn fra Danmark, fører den til hungersnød.",
+"lat": 55.35,
+"lon": 10.95,
+"cat": "hav",
+"dk": true
+},
+{
+"id": "junot",
+"m": "1807-11",
+"date": "30. november 1807",
+"title": "Franske tropper i Lissabon",
+"text": "Portugal nægter at lukke sine havne for britiske skibe. General Junot marcherer gennem Spanien og rykker ind i Lissabon. Dagen før er kongefamilien sejlet til Brasilien under britisk eskorte. Samtidig fylder Napoleon sin allierede Spanien med franske tropper.",
+"lat": 38.72,
+"lon": -9.14,
+"cat": "front"
+},
+{
+"id": "sjaellands-odde",
+"m": "1808-03",
+"date": "22. marts 1808",
+"title": "Slaget ved Sjællands Odde",
+"text": "Danmarks sidste linjeskib, »Prinds Christian Frederik«, bliver indhentet af britiske krigsskibe og kæmper i omkring tre timer, før det går på grund og må overgive sig. Blandt de faldne er løjtnant Peter Willemoes, helten fra Slaget på Reden.",
+"lat": 55.97,
+"lon": 11.37,
+"cat": "hav",
+"dk": true
+},
+{
+"id": "dos-de-mayo",
+"m": "1808-05",
+"until": "1814-04",
+"ongoing": "Krigen i Spanien og Portugal",
+"date": "2. maj 1808",
+"title": "Opstanden i Madrid",
+"text": "Napoleon har lokket Spaniens kongefamilie til Frankrig for at sætte sin bror Joseph på tronen. Madrids indbyggere gør oprør mod de franske tropper, som dagen efter henretter hundredvis. Opstanden breder sig til hele Spanien og bliver til seks års krig. Herfra stammer ordet guerilla, »lille krig«.",
+"lat": 40.42,
+"lon": -3.7,
+"cat": "front"
+},
+{
+"id": "bailen",
+"m": "1808-07",
+"date": "19.–22. juli 1808",
+"title": "Bailén: en fransk hær overgiver sig",
+"text": "I Andalusien bliver general Dupont omringet af spanske tropper og må overgive sig med omkring 18.000 mand. Det er første gang, en af kejser Napoleons hære må overgive sig i åben mark, og nyheden giver hans fjender nyt mod over hele Europa. Kong Joseph flygter fra Madrid.",
+"lat": 38.09,
+"lon": -3.78,
+"cat": "front"
+},
+{
+"id": "romana",
+"m": "1808-08",
+"date": "august 1808",
+"title": "Spanske soldater flygter fra Danmark",
+"text": "En spansk hjælpehær er sendt til Danmark for at deltage i et angreb på Sverige. Da soldaterne hører om opstanden hjemme, lader omkring 9.000 af dem sig hente af britiske skibe ved Nyborg og Langeland. Mens spanierne boede på Koldinghus i marts, brændte slottet ned.",
+"lat": 55.31,
+"lon": 10.79,
+"cat": "politik",
+"dk": true
+},
+{
+"id": "napoleon-madrid",
+"m": "1808-12",
+"date": "4. december 1808",
+"title": "Napoleon indtager Madrid",
+"text": "Napoleon rykker selv ind i Spanien med over 200.000 mand, slår de spanske hære og tager Madrid tilbage. En britisk hær under general Moore må flygte til La Coruña og sejle hjem. Men overalt i landet kæmper spanske guerillaer videre.",
+"lat": 40.42,
+"lon": -3.7,
+"cat": "front"
+},
+{
+"id": "zaragoza",
+"m": "1809-02",
+"date": "20. februar 1809",
+"title": "Zaragoza falder",
+"text": "Efter to måneders belejring og kampe fra hus til hus overgiver Zaragoza sig til franskmændene. Anslået 50.000 mennesker, de fleste civile, er døde af kampene og af sygdom. Byens modstand bliver et symbol for hele Spanien.",
+"lat": 41.65,
+"lon": -0.88,
+"cat": "front"
+},
+{
+"id": "hofer",
+"m": "1809-04",
+"until": "1809-11",
+"ongoing": "Oprøret i Tyrol",
+"date": "april–november 1809",
+"title": "Tyrol gør oprør",
+"text": "Bjergbønderne i Tyrol rejser sig mod Bayern, som har fået landet af Napoleon. Under kroværten Andreas Hofer besejrer bønderne tre gange bayerske og franske tropper ved Bergisel uden for Innsbruck. Men Østrig må opgive Tyrol ved fredsslutningen, og Hofer bliver skudt i Mantova i februar 1810.",
+"lat": 47.25,
+"lon": 11.4,
+"cat": "front"
+},
+{
+"id": "aspern",
+"m": "1809-05",
+"date": "21.–22. maj 1809",
+"title": "Aspern: Napoleons første nederlag",
+"text": "Østrig er gået i krig igen. Napoleon har indtaget Wien og vil over Donau, men ærkehertug Karl angriber, mens kun en del af den franske hær er kommet over. Efter to dage må Napoleon trække sig tilbage. Det er første gang, han selv taber et stort slag.",
+"lat": 48.215,
+"lon": 16.5,
+"cat": "front"
+},
+{
+"id": "wagram",
+"m": "1809-07",
+"date": "5.–6. juli 1809",
+"title": "Slaget ved Wagram",
+"text": "Seks uger efter Aspern går Napoleon igen over Donau og vinder ved Wagram uden for Wien. Omkring 300.000 soldater kæmper i krigenes hidtil største slag. Østrig må afstå Salzburg, dele af Galicien og hele sin kyst ved Adriaterhavet, og kejserens datter Marie Louise bliver året efter gift med Napoleon.",
+"lat": 48.3,
+"lon": 16.56,
+"cat": "front"
+},
+{
+"id": "fredrikshamn",
+"m": "1809-09",
+"date": "17. september 1809",
+"title": "Sverige mister Finland",
+"text": "Rusland har som Napoleons allierede angrebet Sverige og erobret Finland. Ved freden i Fredrikshamn må Sverige afstå en tredjedel af sit rige. Kongen er allerede afsat ved et kup, og året efter vælger svenskerne den franske marskal Bernadotte til kronprins.",
+"lat": 60.57,
+"lon": 27.2,
+"cat": "politik"
+},
+{
+"id": "marie-louise",
+"m": "1810-04",
+"date": "2. april 1810",
+"title": "Napoleon gifter sig med kejserens datter",
+"text": "Napoleon har ladet sig skille fra Joséphine, som ikke har givet ham en arving, og gifter sig med den 18-årige Marie Louise, datter af Østrigs kejser. Året efter får de en søn, som straks får titlen konge af Rom. Korsikaneren er nu i familie med Europas fornemste fyrstehus.",
+"lat": 48.86,
+"lon": 2.34,
+"cat": "politik"
+},
+{
+"id": "torres-vedras",
+"m": "1810-10",
+"date": "oktober 1810",
+"title": "Wellington standser franskmændene ved Torres Vedras",
+"text": "Marskal Masséna rykker ind i Portugal med omkring 65.000 mand. Nord for Lissabon møder han flere rækker af skanser, som Wellington i hemmelighed har ladet bygge. Franskmændene kan ikke komme igennem og sulter, fordi egnen er ryddet for mad. I marts 1811 trækker de sig tilbage.",
+"lat": 39.09,
+"lon": -9.26,
+"cat": "front"
+},
+{
+"id": "hansestaeder",
+"m": "1810-12",
+"date": "13. december 1810",
+"title": "Frankrig når til Østersøen",
+"text": "For at stoppe smugleriet med britiske varer indlemmer Napoleon Nordvesttyskland med Hamborg, Bremen og Lübeck i Frankrig; Holland er indlemmet i juli. Kejserriget har nu 130 departementer og når fra Rom til Lübeck. Samme måned åbner zar Alexander Ruslands havne for neutrale skibe.",
+"lat": 53.55,
+"lon": 10.0,
+"cat": "samfund"
+},
+{
+"id": "anholt",
+"m": "1811-03",
+"date": "27. marts 1811",
+"title": "Slaget om Anholt",
+"text": "Briterne har besat Anholt for at holde fyret tændt for deres konvojer gennem Kattegat. Omkring 1.000 danske soldater og søfolk sejler ud for at tage øen tilbage, men angrebet slår fejl, da britiske krigsskibe dukker op. Over 500 danskere bliver taget til fange.",
+"lat": 56.71,
+"lon": 11.57,
+"cat": "hav",
+"dk": true
+},
+{
+"id": "cadiz",
+"m": "1812-03",
+"date": "19. marts 1812",
+"title": "Spaniens grundlov i Cádiz",
+"text": "I det belejrede Cádiz vedtager en spansk nationalforsamling en af Europas frieste grundlove: Magten udgår fra folket, og kongen skal dele den med et valgt parlament. Tilhængerne kaldes »liberales«, og herfra stammer ordet liberal som politisk betegnelse. Kongen afskaffer grundloven, da han vender hjem i 1814.",
+"lat": 36.53,
+"lon": -6.29,
+"cat": "samfund"
+},
+{
+"id": "rusland",
+"m": "1812-06",
+"date": "24. juni 1812",
+"title": "Napoleon går ind i Rusland",
+"text": "Med omkring en halv million soldater fra hele Europa går Napoleon over grænsefloden Njemen. Det er den største hær, Europa har set. Russerne trækker sig tilbage og brænder forråd og landsbyer bag sig, så angriberne hverken finder mad eller et afgørende slag.",
+"lat": 54.9,
+"lon": 23.9,
+"cat": "front"
+},
+{
+"id": "lyngoer",
+"m": "1812-07",
+"date": "6. juli 1812",
+"title": "Fregatten Najaden sænkes ved Lyngør",
+"text": "Fregatten »Najaden«, det sidste store krigsskib i den dansk-norske flåde, bliver skudt i sænk af det britiske linjeskib »Dictator« i havnen ved Lyngør i Sydnorge. Omkring 130 mand omkommer. Herefter behersker briterne farvandet mellem Danmark og Norge.",
+"lat": 58.63,
+"lon": 9.15,
+"cat": "hav",
+"dk": true
+},
+{
+"id": "salamanca",
+"m": "1812-07",
+"date": "22. juli 1812",
+"title": "Wellington sejrer ved Salamanca",
+"text": "Wellington slår marskal Marmonts hær ved Salamanca og rykker i august ind i Madrid. Franskmændene må opgive belejringen af Cádiz og rømme hele Sydspanien. Selv om de tager Madrid tilbage i november, er deres greb om Spanien svækket for altid.",
+"lat": 40.9,
+"lon": -5.66,
+"cat": "front"
+},
+{
+"id": "borodino",
+"m": "1812-09",
+"date": "7. september 1812",
+"title": "Slaget ved Borodino",
+"text": "Omkring 110 km vest for Moskva tager russerne under general Kutuzov endelig kampen op. Det bliver krigenes blodigste dag: Anslået 70.000 mand bliver dræbt eller såret. Russerne trækker sig tilbage, men deres hær er ikke knust.",
+"lat": 55.52,
+"lon": 35.82,
+"cat": "front"
+},
+{
+"id": "moskva",
+"m": "1812-09",
+"date": "14. september 1812",
+"title": "Moskva brænder",
+"text": "Napoleon rider ind i en næsten tom by. Samme nat bryder brande ud, formentlig påsat af russerne selv, og på få dage brænder størstedelen af Moskva. Napoleon venter fem uger i Kreml på et fredstilbud fra zaren. Det kommer aldrig.",
+"lat": 55.75,
+"lon": 37.62,
+"cat": "front"
+},
+{
+"id": "tilbagetog",
+"m": "1812-10",
+"until": "1812-12",
+"ongoing": "Tilbagetoget fra Moskva",
+"date": "19. oktober – 14. december 1812",
+"title": "Tilbagetoget fra Moskva",
+"text": "Napoleon forlader Moskva for sent. Sult, frost og kosakker river hæren i stykker på vejen tilbage ad den samme udplyndrede rute. Ved floden Berezina sidst i november omkommer tusinder under overgangen. Af den halve million, der drog ind i Rusland, vender kun anslået 110.000 tilbage.",
+"lat": 54.32,
+"lon": 28.35,
+"cat": "front"
+},
+{
+"id": "statsbankerot",
+"m": "1813-01",
+"date": "5. januar 1813",
+"title": "Statsbankerotten",
+"text": "Krigen har ruineret den danske stat, som har trykt alt for mange pengesedler. Nu bliver de gamle sedler byttet til nye, der kun er en sjettedel værd. Mange danskere mister deres opsparing, og det tager landet årtier at komme på fode igen.",
+"lat": 55.68,
+"lon": 12.58,
+"cat": "samfund",
+"dk": true
+},
+{
+"id": "preussen",
+"m": "1813-03",
+"date": "17. marts 1813",
+"title": "Preussen rejser sig",
+"text": "Kong Frederik Vilhelm 3. erklærer Frankrig krig og opfordrer i opråbet »Til mit folk« alle preussere til at gribe til våben. Frivillige melder sig i tusindvis. Rusland og Preussen står nu sammen. Samme forår slutter Sverige sig til Napoleons modstandere, og i august følger Østrig.",
+"lat": 51.11,
+"lon": 17.03,
+"cat": "politik"
+},
+{
+"id": "vitoria",
+"m": "1813-06",
+"date": "21. juni 1813",
+"title": "Vitoria: Spanien er befriet",
+"text": "Wellington slår kong Josephs hær ved Vitoria i Baskerlandet. Franskmændene flygter mod Pyrenæerne og efterlader kanoner, krigskasse og kongens bagage. Efter fem års krig er Napoleons styre i Spanien forbi, og i oktober går Wellington ind i Frankrig.",
+"lat": 42.85,
+"lon": -2.67,
+"cat": "front"
+},
+{
+"id": "leipzig",
+"m": "1813-10",
+"date": "16.–19. oktober 1813",
+"title": "Folkeslaget ved Leipzig",
+"text": "Over en halv million soldater fra næsten hele Europa kæmper i fire dage ved Leipzig. Russere, preussere, østrigere og svenskere omringer Napoleon, og hans sachsiske tropper skifter side midt i slaget. Napoleon må flygte mod Rhinen. Hans magt over Tyskland er brudt.",
+"lat": 51.31,
+"lon": 12.41,
+"cat": "front"
+},
+{
+"id": "sehested",
+"m": "1813-12",
+"date": "10. december 1813",
+"title": "Slaget ved Sehested",
+"text": "Svenske, russiske og tyske tropper under den svenske kronprins Karl Johan er rykket ind i Holsten. Ved landsbyen Sehested slår den danske hær sig igennem en fjendtlig styrke og når frem til fæstningen Rendsborg. Det er en sejr, men krigen er tabt, og Danmark må bede om våbenhvile.",
+"lat": 54.37,
+"lon": 9.82,
+"cat": "front",
+"dk": true
+},
+{
+"id": "kiel",
+"m": "1814-01",
+"date": "14. januar 1814",
+"title": "Freden i Kiel: Danmark mister Norge",
+"text": "Danmark står på den tabende side og må afstå Norge til Sveriges konge efter 434 års fællesskab. Island, Færøerne og Grønland bliver hos Danmark. Staten, der før krigen var en mellemstor europæisk magt med en stor flåde, er nu en småstat.",
+"lat": 54.32,
+"lon": 10.14,
+"cat": "politik",
+"dk": true
+},
+{
+"id": "paris1814",
+"m": "1814-03",
+"date": "31. marts 1814",
+"title": "De allierede i Paris",
+"text": "Russiske, preussiske og østrigske tropper rykker ind i Paris med zar Alexander i spidsen. Napoleon har kæmpet dygtigt i Frankrig med en lille hær, men hans marskaller nægter at fortsætte. Den 6. april abdicerer han i Fontainebleau og bliver sendt til øen Elba. Ludvig 18. bliver konge.",
+"lat": 48.86,
+"lon": 2.35,
+"cat": "front"
+},
+{
+"id": "eidsvoll",
+"m": "1814-05",
+"date": "17. maj 1814",
+"title": "Norges grundlov på Eidsvoll",
+"text": "Nordmændene nægter at lade sig give væk. 112 valgte mænd vedtager på Eidsvoll en af tidens mest demokratiske grundlove og vælger den danske prins Christian Frederik til konge. Sverige angriber i juli, og i november går Norge i union med Sverige, men beholder sin grundlov.",
+"lat": 60.3,
+"lon": 11.26,
+"cat": "politik",
+"dk": true
+},
+{
+"id": "wienerkongres",
+"m": "1814-09",
+"until": "1815-06",
+"ongoing": "Wienerkongressen",
+"date": "september 1814 – juni 1815",
+"title": "Wienerkongressen",
+"text": "Europas fyrster og diplomater mødes i Wien for at tegne kortet om efter Napoleon. Stormagterne deler land mellem sig for at skabe ligevægt: Preussen får Rhinlandet, Rusland det meste af Polen og Østrig Norditalien. Mellem forhandlingerne holdes der baller: »Kongressen danser«.",
+"lat": 48.21,
+"lon": 16.37,
+"cat": "politik"
+},
+{
+"id": "elba",
+"m": "1815-03",
+"date": "1. marts 1815",
+"title": "Napoleon vender tilbage",
+"text": "Napoleon er sluppet væk fra Elba og går i land ved Golfe-Juan med omkring 1.000 mand. Soldaterne, der sendes ud for at fange ham, går over til ham, og 20. marts er han i Paris, uden at der er løsnet et skud. Ludvig 18. flygter. De Hundrede Dage er begyndt.",
+"lat": 43.57,
+"lon": 7.07,
+"cat": "politik"
+},
+{
+"id": "waterloo",
+"m": "1815-06",
+"date": "18. juni 1815",
+"title": "Slaget ved Waterloo",
+"text": "Syd for Bruxelles angriber Napoleon Wellingtons britisk-hollandsk-tyske hær, før preusserne kan nå frem. Wellington holder stand hele dagen, og sidst på eftermiddagen falder Blüchers preussere franskmændene i flanken. Den franske hær går i opløsning, og fire dage senere abdicerer Napoleon for anden gang.",
+"lat": 50.68,
+"lon": 4.41,
+"cat": "front"
+},
+{
+"id": "sankt-helena",
+"m": "1815-10",
+"date": "15. oktober 1815",
+"title": "Napoleon ankommer til Sankt Helena",
+"text": "Briterne har sendt Napoleon fra Plymouth til Sankt Helena, en klippeø i Sydatlanten omkring 1.900 km fra Afrikas kyst. Her dør han i 1821, 51 år gammel. I Paris slutter sejrherrerne 20. november en ny og hårdere fred: Frankrig skal betale erstatning og have en besættelseshær i landet.",
+"lat": 50.37,
+"lon": -4.14,
+"cat": "politik"
+}
+]

@@ -27,8 +27,9 @@ Then open http://localhost:8000. Append `#1962` to jump to a year, or `#1962/cub
 | `data/audio.json` | Voice name and the list of recorded clips in `audio/`. Written by `scripts/tts.py`. |
 | `audio/` | One MP3 per event and per year, named by a hash of the voice and the text. |
 | `data/borders_*.json` | Simplified border snapshots (1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000). The 1815 map is used until 1864 (so the US conquests from Mexico in 1848 only show from 1865, but Schleswig and Holstein stay separate until the war of 1864), and the 1900 map takes its Africa from the 1914 map, because the source has no colonial partition of Africa. The 2000 map is used for 2000–2025, so East Timor, Kosovo, South Sudan and Crimea are not shown. |
-| `scripts/` | Python scripts used to build the border files, the read-aloud clips, the Ukraine data and the Roman map data. |
+| `scripts/` | Python scripts used to build the border files, the read-aloud clips and the map data of the other pages. |
 | `rom/` | A separate page for the Roman state year by year, 509 BC–AD 476: a map of the Mediterranean world where the territory grows and shrinks each year, with the period's own events and campaign arrows. See [The Roman page](#the-roman-page). |
+| `napoleon/` | A separate page for the Napoleonic Wars, month by month from November 1799 to November 1815: a map of Europe where every region is coloured by its relation to France (part of it, dependent state, ally, at war, neutral, occupied), with the wars' own events and campaign arrows. See [The Napoleonic Wars page](#the-napoleonic-wars-page). |
 | `borgerkrig/` | A separate page for the American Civil War, month by month from November 1860 to June 1865: a map of the United States with the area the Confederacy held, the war's own events and campaign arrows. See [The Civil War page](#the-civil-war-page). |
 | `ukraine/` | A separate page for the Russia–Ukraine war, month by month from February 2022: a regional map with Russian-held and contested areas, the war's own events and campaign arrows. See [ukraine/data/README.md](ukraine/data/README.md). |
 
@@ -62,6 +63,20 @@ python3 scripts/rome.py
 ```
 
 The events and arrows in `rom/data/events.json` and `campaigns.json` are written by hand. Years are integers, negative before Christ.
+
+## The Napoleonic Wars page
+
+`napoleon/index.html` is a copy of the Civil War page for the wars from Napoleon's coup in November 1799 to the second Peace of Paris in November 1815. The rail shows one of two periods at a time, 1799–1807 or 1808–1815, as on the main page. The map is coloured by each region's relation to France at the end of the month: France and the land it annexed, its dependent states, its allies, the states at war with it and the neutral ones. Occupied regions are hatched, and the names of the states move with their borders.
+
+There is no dataset of the borders of these years, so `scripts/napoleon.py` puts about 110 regions together from today's provinces in Natural Earth (French departments, Italian regions, Polish voivodeships and so on). Where a border of the time cuts through a province of today, the province is cut along a few straight lines: the Rhine, the line of the French annexation of 1810, the Elbe. Small states are merged into one region. The borders are therefore approximate; what was fact-checked is `scripts/napoleon_regions.py`, which lists who held each region from which month, each state's relation to France, and the occupations.
+
+The borders are stored once, as arcs between the points where three regions meet, and simplified arc by arc, so that neighbouring regions still fit together; the page puts the arcs back together and draws a border clearly where two states meet and faintly where two regions of one state meet. After editing the regions, rebuild the data (a few seconds; it uses the Natural Earth files in `.cache/ne/`):
+
+```bash
+python3 scripts/napoleon.py
+```
+
+The events, arrows and places in `napoleon/data/` are written by hand. The page reads aloud with the browser's own voice.
 
 ## The Civil War page
 
@@ -97,7 +112,7 @@ Run this after adding or editing events. It needs a Google Cloud API key with th
 python3 scripts/tts.py --prune
 ```
 
-The clips cover the main page and the Roman page (its events, and the year announcements for years that have events; "f.Kr." and "e.Kr." are read as "før/efter Kristus"). The Ukraine page uses the browser voice. Only clips whose text changed are generated again. `--prune` deletes the clips that no longer match any text, but only when every clip was generated. A full run is about 175,000 characters, which costs at most a few dollars. Set `TTS_VOICE` once to switch voice; that regenerates every clip, and later runs keep the voice stored in `data/audio.json`.
+The clips cover the main page and the Roman page (its events, and the year announcements for years that have events; "f.Kr." and "e.Kr." are read as "før/efter Kristus"). The other pages use the browser voice. Only clips whose text changed are generated again. `--prune` deletes the clips that no longer match any text, but only when every clip was generated. A full run is about 175,000 characters, which costs at most a few dollars. Set `TTS_VOICE` once to switch voice; that regenerates every clip, and later runs keep the voice stored in `data/audio.json`.
 
 ## Accuracy
 
@@ -113,6 +128,8 @@ Known limitations:
 Border data: [historical-basemaps](https://github.com/aourednik/historical-basemaps) by A. Ourednik, licensed GPL-3.0. The simplified files in `data/borders_*.json` are derived from it.
 
 Roman page: coasts, rivers and lakes from [Natural Earth](https://www.naturalearthdata.com) (public domain); the regions and their timelines are this project's own.
+
+Napoleonic Wars and Civil War pages: provinces, states, rivers and lakes from [Natural Earth](https://www.naturalearthdata.com) (public domain); the regions, zones and timelines are this project's own.
 
 Ukraine page: territorial control from VIINA (Zhukov and Ayers 2023, ODbL); basemap from [Natural Earth](https://www.naturalearthdata.com) (public domain).
 
